@@ -69,7 +69,7 @@ rgbColorList = list(rgbColor)
 rgbColorList[0] = 145
 print(rgbColorList)
 
-rgbColor = tuple(rgbColorList)
+rgbColor = tuple(rgbColorList);
 print(rgbColor)
 
 
