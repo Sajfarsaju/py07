@@ -162,9 +162,9 @@ class Animal:
 
 class Cat(Animal):
     def sound(self):
-        print(f"{self.name} makes mewww sound...")
+        print(f"{self.name} makes mewww sound...");
 
-cat1 = Cat("Micky", "White")
+cat1 = Cat("Micky", "White");
 # cat1.info()
 # cat1.sound()
 
